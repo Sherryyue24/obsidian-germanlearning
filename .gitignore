@@ -1,0 +1,20 @@
+# Recordings & transcripts (personal audio — never commit)
+recordings/
+*.wav
+*.mp3
+*.m4a
+transcripts/
+fluency/
+
+# Python venv
+.venv/
+.venvs/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# This harness is meant to live inside an Obsidian vault — never leak vault state
+.obsidian/
+.trash/
